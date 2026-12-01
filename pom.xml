@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
@@ -29,14 +29,14 @@
     </developers>
 
     <properties>
-        <sonar-maven-plugin.version>5.8.0.7211</sonar-maven-plugin.version>
+        <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
         <sonar.projectKey>sergiobsilva2505_task-manager</sonar.projectKey>
         <sonar.organization>sergiobsilva2505</sonar.organization>
         <sonar.scm.disabled>true</sonar.scm.disabled>
         <java.version>21</java.version>
         <lombok.version>1.18.48</lombok.version>
         <mapstruct.version>1.6.3</mapstruct.version>
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
         <dotenv.version>5.1.0</dotenv.version>
         <jacoco.version>0.8.16</jacoco.version>
         <testcontainers.version>2.0.5</testcontainers.version>
