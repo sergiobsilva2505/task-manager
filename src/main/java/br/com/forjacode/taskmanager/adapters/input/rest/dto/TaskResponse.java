@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
 import java.util.UUID;
 
 public record TaskResponse(
-        @Schema(description = "Identificador único da tarefa")
+        @Schema(description = "Identificador único da tarefa", accessMode = Schema.AccessMode.READ_ONLY)
         UUID id,
         @Schema(description = "Título da tarefa", example = "Finalizar o projeto")
         String title,
@@ -21,8 +21,8 @@ public record TaskResponse(
         Priority priority,
         @Schema(description = "Prazo de vencimento da tarefa", example = "2024-12-31T23:59:59")
         LocalDateTime dueDate,
-        @Schema(description = "Data e hora de criação da tarefa")
+        @Schema(description = "Data e hora de criação da tarefa", accessMode = Schema.AccessMode.READ_ONLY)
         Instant createdAt,
-        @Schema(description = "Data e hora da última atualização da tarefa")
+        @Schema(description = "Data e hora da última atualização da tarefa", accessMode = Schema.AccessMode.READ_ONLY)
         Instant updatedAt) {
 }
